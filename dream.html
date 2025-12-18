@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>RitongaAutomotive | Dream Automobile</title>
+
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <!-- Bootstrap Icons -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css"
+      rel="stylesheet"
+    />
+
+    <!-- Bootstrap Icons -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css"
+      rel="stylesheet"
+    />
+
+    <style>
+      :root {
+        --brand-primary: #0d1b2a; /* Navy */
+        --brand-secondary: #1b263b; /* Dark Blue */
+        --brand-accent: #e63946; /* Red Accent */
+      }
+
+      body {
+        font-family: "Segoe UI", sans-serif;
+      }
+
+      .navbar {
+        background: var(--brand-primary);
+      }
+
+      .navbar-brand span {
+        color: var(--brand-accent);
+      }
+
+      .hero {
+        background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+          url("https://images.unsplash.com/photo-1503376780353-7e6692767b70")
+            center/cover no-repeat;
+        min-height: 90vh;
+        color: white;
+      }
+
+      .btn-brand {
+        background: var(--brand-accent);
+        color: white;
+        border-radius: 30px;
+      }
+
+      .btn-brand:hover {
+        background: #c92f3b;
+      }
+
+      .section-title {
+        color: var(--brand-primary);
+      }
+
+      .logo-box {
+        font-weight: 700;
+        letter-spacing: 1px;
+      }
+
+      /* CONTACT SECTION */
+      .contact-section {
+        padding: 100px 0;
+        background: radial-gradient(circle at top, white, white);
+      }
+
+      .contact-title {
+        color: black;
+        font-weight: 600;
+        margin-bottom: 30px;
+      }
+
+      /* ICON CONTAINER */
+      .contact-icons {
+        display: flex;
+        justify-content: center;
+        gap: 28px;
+        margin-bottom: 40px;
+      }
+
+      /* ICON STYLE */
+      .icon-box {
+        width: 48px;
+        height: 48px;
+        border-radius: 14px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 22px;
+        color: white;
+        text-decoration: none;
+        transition: 0.35s ease;
+        position: relative;
+      }
+
+      /* HOVER EFFECT */
+      .icon-box:hover {
+        transform: translateY(-8px) scale(1.08);
+        box-shadow: 0 0 25px rgba(255, 255, 255, 0.25);
+      }
+
+      /* COLORS */
+      .ig {
+        background: linear-gradient(45deg, #f58529, #dd2a7b, #8134af);
+      }
+
+      .github {
+        background: #24292e;
+      }
+
+      .email {
+        background: #00c2a8;
+      }
+
+      .yt {
+        background: #ff0000;
+      }
+
+      /* FLOATING ANIMATION */
+      @keyframes float {
+        0% {
+          transform: translateY(0);
+        }
+        50% {
+          transform: translateY(-10px);
+        }
+        100% {
+          transform: translateY(0);
+        }
+      }
+
+      .float1 {
+        animation: float 4s ease-in-out infinite;
+      }
+      .float2 {
+        animation: float 4.6s ease-in-out infinite;
+      }
+      .float3 {
+        animation: float 5.2s ease-in-out infinite;
+      }
+      .float4 {
+        animation: float 4.8s ease-in-out infinite;
+      }
+
+      /* BUTTON */
+      .contact-btn {
+        display: inline-block;
+        padding: 14px 26px;
+        border-radius: 14px;
+        background: linear-gradient(135deg, #7b5cff, #00d4ff);
+        color: white;
+        font-weight: 500;
+        text-decoration: none;
+        transition: 0.3s;
+      }
+
+      .contact-btn:hover {
+        box-shadow: 0 0 25px rgba(123, 92, 255, 0.6);
+        transform: translateY(-3px);
+      }
+
+      /* FOOTER */
+      .footer {
+        background: #000;
+        padding: 20px;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+      <div class="container">
+        <a class="navbar-brand logo-box" href="#">
+          Bariezan<span>Automotive</span>
+        </a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navMenu"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navMenu">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="#services">Layanan</a>
+            </li>
+            <li class="nav-item"><a class="nav-link" href="#cars">Mobil</a></li>
+            <li class="nav-item">
+              <a class="nav-link" href="#booking">Test Drive</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#about">Tentang</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero d-flex align-items-center text-center">
+      <div class="container">
+        <h1 class="display-4 fw-bold">Dream Automobile Experience</h1>
+        <p class="lead">
+          Solusi kendaraan berkualitas dengan layanan profesional & terpercaya
+        </p>
+        <a href="#booking" class="btn btn-brand btn-lg mt-3"
+          >Booking Test Drive</a
+        >
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="py-5">
+      <div class="container">
+        <h2 class="text-center section-title mb-4">Layanan Kami</h2>
+        <div class="row g-4">
+          <div class="col-md-4">
+            <div class="card text-center h-100 shadow-sm">
+              <div class="card-body">
+                <i class="bi bi-car-front-fill fs-1 text-danger"></i>
+                <h5 class="mt-3">Penjualan Mobil</h5>
+                <p>Koleksi mobil pilihan dengan kualitas terbaik.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card text-center h-100 shadow-sm">
+              <div class="card-body">
+                <i class="bi bi-tools fs-1 text-danger"></i>
+                <h5 class="mt-3">Service & Perawatan</h5>
+                <p>Didukung teknisi profesional & berpengalaman.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card text-center h-100 shadow-sm">
+              <div class="card-body">
+                <i class="bi bi-credit-card fs-1 text-danger"></i>
+                <h5 class="mt-3">Kredit & Leasing</h5>
+                <p>Proses mudah, aman, dan transparan.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cars -->
+    <section id="cars" class="py-5 bg-light">
+      <div class="container">
+        <h2 class="text-center section-title mb-4">Mobil Unggulan</h2>
+        <div class="row g-4">
+          <div class="col-md-4">
+            <div class="card shadow-sm">
+              <img src="image/gambar bmw.jpg" class="card-img-top" />
+              <div class="card-body">
+                <h5>Sport Sedan (BMW M3)</h5>
+                <p>Performa tinggi & desain elegan.</p>
+                <button
+                  class="btn btn-brand w-100"
+                  onclick="sendWA('Sport Sedan')"
+                >
+                  Hubungi WhatsApp
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="card shadow-sm">
+              <img src="image/gambar lamborghini.jpg" class="card-img-top" />
+              <div class="card-body">
+                <h5>SUV Premium (LAMBORGHINI URUS)</h5>
+                <p>Performa tinggi & desain elegan.</p>
+                <button
+                  class="btn btn-brand w-100"
+                  onclick="sendWA('Sport Sedan')"
+                >
+                  Hubungi WhatsApp
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="card shadow-sm">
+              <img src="image/gambar picanto 1.jpg" class="card-img-top" />
+              <div class="card-body">
+                <h5>City Car (KIA PICANTO)</h5>
+                <p>Performa tinggi & desain elegan.</p>
+                <button
+                  class="btn btn-brand w-100"
+                  onclick="sendWA('Sport Sedan')"
+                >
+                  Hubungi WhatsApp
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Booking Test Drive -->
+    <section id="booking" class="py-5">
+      <div class="container">
+        <h2 class="text-center section-title mb-4">Booking Test Drive</h2>
+        <div class="row justify-content-center">
+          <div class="col-md-6">
+            <div class="card shadow-sm">
+              <div class="card-body">
+                <form onsubmit="bookingWA(); return false;">
+                  <div class="mb-3">
+                    <label class="form-label">Nama Lengkap</label>
+                    <input
+                      type="text"
+                      id="nama"
+                      class="form-control"
+                      required
+                    />
+                  </div>
+                  <div class="mb-3">
+                    <label class="form-label">Nomor WhatsApp</label>
+                    <input type="tel" id="wa" class="form-control" required />
+                  </div>
+                  <div class="mb-3">
+                    <label class="form-label">Mobil Pilihan</label>
+                    <select id="mobil" class="form-select">
+                      <option>Sport Sedan</option>
+                      <option>SUV Premium</option>
+                      <option>City Car</option>
+                    </select>
+                  </div>
+                  <button class="btn btn-brand w-100">
+                    Kirim via WhatsApp
+                  </button>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="contact-section">
+      <div class="container text-center">
+        <h2 class="contact-title">Contact</h2>
+
+        <div class="contact-icons">
+          <a
+            href="https://instagram.com/Bariezan_1609"
+            target="_blank"
+            class="icon-box ig float1"
+          >
+            <i class="bi bi-instagram"></i>
+          </a>
+
+          <a
+            href="https://github.com/muhammadfarishsi16-code"
+            target="_blank"
+            class="icon-box github float2"
+          >
+            <i class="bi bi-github"></i>
+          </a>
+
+          <a
+            href="mailto:muhammadfarishsi16@gmail.com"
+            class="icon-box email float3"
+          >
+            <i class="bi bi-envelope-fill"></i>
+          </a>
+
+          <a
+            href="https://youtube.com/@MuhammadFarshar"
+            target="_blank"
+            class="icon-box yt float4"
+          >
+            <i class="bi bi-youtube"></i>
+          </a>
+        </div>
+
+        <a href="#contact" class="contact-btn">
+          Try Contacting Me With Those Contacts
+        </a>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="py-5 bg-light">
+      <div class="container">
+        <h2 class="text-center section-title mb-3">
+          Tentang BariezanAutomotive
+        </h2>
+        <p class="text-center">
+          BariezanAutomotive merupakan unit usaha otomotif profesional di bawah
+          brand Bariezan Living CO. yang menghadirkan solusi kendaraan modern,
+          aman, dan terpercaya melalui konsep Dream Automobile.
+        </p>
+      </div>
+    </section>
+    <br />
+
+    <!-- Footer -->
+    <footer
+      class="text-center text-white py-3"
+      style="background: var(--brand-primary)"
+    >
+      <small>&copy; 2025 BariezanAutomotive • Dream Automobile</small>
+
+      <br /><br />
+      <a
+        href="index.html"
+        target="_blank"
+        class="text-center fw-bold mb-4"
+        style="color: antiquewhite; text-align: center"
+      >
+        return to the homepage 👉
+      </a>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- WhatsApp Script -->
+    <script>
+      const phone = "6281234567890"; // ganti nomor WA
+
+      function sendWA(car) {
+        const text = `Halo RitongaAutomotive, saya tertarik dengan ${car}. Mohon info lebih lanjut.`;
+        window.open(`https://wa.me/${phone}?text=${encodeURIComponent(text)}`);
+      }
+
+      function bookingWA() {
+        const nama = document.getElementById("nama").value;
+        const wa = document.getElementById("wa").value;
+        const mobil = document.getElementById("mobil").value;
+
+        const msg = `Halo RitongaAutomotive,%0ANama: ${nama}%0AWhatsApp: ${wa}%0AMobil: ${mobil}%0ASaya ingin booking test drive.`;
+        window.open(`https://wa.me/${phone}?text=${msg}`);
+      }
+    </script>
+  </body>
+</html>

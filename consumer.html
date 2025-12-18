@@ -1,0 +1,611 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ritonga HomeMart | Solusi Kebutuhan Rumah Tangga</title>
+
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <!-- Google Font -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Bootstrap Icons -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css"
+      rel="stylesheet"
+    />
+
+    <style>
+      :root {
+        --brand-primary: #0f766e; /* Teal */
+        --brand-dark: #064e4a;
+        --brand-light: #ccfbf1;
+      }
+      body {
+        font-family: "Poppins", sans-serif;
+      }
+      .navbar {
+        background-color: var(--brand-primary);
+      }
+      .navbar-brand,
+      .nav-link {
+        color: #fff !important;
+      }
+      .hero {
+        background: linear-gradient(
+            rgba(6, 78, 74, 0.85),
+            rgba(6, 78, 74, 0.85)
+          ),
+          url("https://images.unsplash.com/photo-1582582429416-8f3f5a3c8f94");
+        background-size: cover;
+        background-position: center;
+        color: white;
+        min-height: 90vh;
+        display: flex;
+        align-items: center;
+      }
+      .btn-primary {
+        background: var(--brand-primary);
+        border: none;
+      }
+      .btn-primary:hover {
+        background: var(--brand-dark);
+      }
+      .product-card {
+        transition: 0.3s;
+      }
+      .product-card:hover {
+        transform: translateY(-8px);
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+      }
+      footer {
+        background: var(--brand-dark);
+        color: #fff;
+      }
+      .logo-box {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        font-weight: 700;
+        font-size: 1.3rem;
+      }
+      .logo-icon {
+        width: 40px;
+        height: 40px;
+        border-radius: 10px;
+        background: var(--brand-light);
+        color: var(--brand-primary);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-weight: 800;
+      }
+
+      .contact-section {
+        padding: 100px 0;
+        background: radial-gradient(circle at top, whitesmoke, whitesmoke);
+      }
+
+      .contact-title {
+        color: black;
+        font-weight: 600;
+        margin-bottom: 30px;
+      }
+
+      /* ICON CONTAINER */
+      .contact-icons {
+        display: flex;
+        justify-content: center;
+        gap: 28px;
+        margin-bottom: 40px;
+      }
+
+      /* ICON STYLE */
+      .icon-box {
+        width: 48px;
+        height: 48px;
+        border-radius: 14px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 22px;
+        color: white;
+        text-decoration: none;
+        transition: 0.35s ease;
+        position: relative;
+      }
+
+      /* HOVER EFFECT */
+      .icon-box:hover {
+        transform: translateY(-8px) scale(1.08);
+        box-shadow: 0 0 25px rgba(255, 255, 255, 0.25);
+      }
+
+      /* COLORS */
+      .ig {
+        background: linear-gradient(45deg, #f58529, #dd2a7b, #8134af);
+      }
+
+      .github {
+        background: #24292e;
+      }
+
+      .email {
+        background: #00c2a8;
+      }
+
+      .yt {
+        background: #ff0000;
+      }
+
+      /* FLOATING ANIMATION */
+      @keyframes float {
+        0% {
+          transform: translateY(0);
+        }
+        50% {
+          transform: translateY(-10px);
+        }
+        100% {
+          transform: translateY(0);
+        }
+      }
+
+      .float1 {
+        animation: float 4s ease-in-out infinite;
+      }
+      .float2 {
+        animation: float 4.6s ease-in-out infinite;
+      }
+      .float3 {
+        animation: float 5.2s ease-in-out infinite;
+      }
+      .float4 {
+        animation: float 4.8s ease-in-out infinite;
+      }
+
+      /* BUTTON */
+      .contact-btn {
+        display: inline-block;
+        padding: 14px 26px;
+        border-radius: 14px;
+        background: linear-gradient(135deg, #7b5cff, #00d4ff);
+        color: white;
+        font-weight: 500;
+        text-decoration: none;
+        transition: 0.3s;
+      }
+
+      .contact-btn:hover {
+        box-shadow: 0 0 25px rgba(123, 92, 255, 0.6);
+        transform: translateY(-3px);
+      }
+    </style>
+  </head>
+  <body>
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg fixed-top">
+      <div class="container">
+        <a class="navbar-brand" href="#"
+          ><div class="logo-box">
+            <div class="logo-icon">B</div>
+            Bariezan HomeMart
+          </div></a
+        >
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navMenu"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navMenu">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="#products">Produk</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#categories">Kategori</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#about">Tentang</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#contact">Kontak</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero text-center">
+      <div class="container">
+        <h1 class="fw-bold">Bariezan HomeMart</h1>
+        <p class="lead mt-3">
+          Solusi Modern & Terpercaya untuk Kebutuhan Rumah Tangga
+        </p>
+        <a href="#products" class="btn btn-primary btn-lg mt-4"
+          >Belanja Sekarang</a
+        >
+      </div>
+    </section>
+
+    <!-- CATEGORIES -->
+    <section id="categories" class="py-5">
+      <div class="container">
+        <h2 class="text-center fw-bold mb-4">Kategori Produk</h2>
+        <div class="row g-4">
+          <div class="col-md-3">
+            <div class="category-box">
+              🧽
+              <h6 class="mt-2">Alat Kebersihan</h6>
+            </div>
+          </div>
+          <div class="col-md-3">
+            <div class="category-box">
+              🍳
+              <h6 class="mt-2">Peralatan Dapur</h6>
+            </div>
+          </div>
+          <div class="col-md-3">
+            <div class="category-box">
+              🪑
+              <h6 class="mt-2">Perabot Rumah</h6>
+            </div>
+          </div>
+          <div class="col-md-3">
+            <div class="category-box">
+              🧴
+              <h6 class="mt-2">Perawatan Rumah</h6>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRODUCTS -->
+    <!-- PRODUCTS -->
+    <section id="products" class="py-5 bg-light">
+      <div class="container">
+        <h2 class="text-center fw-bold mb-5">Produk Unggulan</h2>
+        <div class="row g-4">
+          <div class="col-md-4">
+            <div class="card product-card">
+              <img src="image/alat pel.jpg" class="card-img-top" />
+              <div class="card-body">
+                <h5>Set Alat Pel</h5>
+                <p class="fw-bold text-success">Rp150.000</p>
+                <button
+                  class="btn btn-primary w-100"
+                  onclick="addToCart('Set Alat Pel',150000)"
+                >
+                  Tambah ke Keranjang
+                </button>
+                <a href="#detail" class="btn btn-outline-secondary w-100 mt-2"
+                  >Detail Produk</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="card product-card">
+              <img src="image/gambar wajan.jpg" class="card-img-top" />
+              <div class="card-body">
+                <h5>Wajan</h5>
+                <p class="fw-bold text-success">Rp220.000</p>
+                <button
+                  class="btn btn-primary w-100"
+                  onclick="addToCart('Wajan Anti Lengket',220000)"
+                >
+                  Tambah ke Keranjang
+                </button>
+                <a href="#detail" class="btn btn-outline-secondary w-100 mt-2"
+                  >Detail Produk</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="card product-card">
+              <img src="image/gambar rice cooker.jpg" class="card-img-top" />
+              <div class="card-body">
+                <h5>Rice Cooker</h5>
+                <p class="fw-bold text-success">Rp307.000</p>
+                <button
+                  class="btn btn-primary w-100"
+                  onclick="addToCart('Wajan Anti Lengket',220000)"
+                >
+                  Tambah ke Keranjang
+                </button>
+                <a href="#detail" class="btn btn-outline-secondary w-100 mt-2"
+                  >Detail Produk</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="card product-card">
+              <img src="image/gambar kompor.jpg" class="card-img-top" />
+              <div class="card-body">
+                <h5>Kompor</h5>
+                <p class="fw-bold text-success">Rp730.000</p>
+                <button
+                  class="btn btn-primary w-100"
+                  onclick="addToCart('Wajan Anti Lengket',220000)"
+                >
+                  Tambah ke Keranjang
+                </button>
+                <a href="#detail" class="btn btn-outline-secondary w-100 mt-2"
+                  >Detail Produk</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="card product-card">
+              <img src="image/gambar vaacum.jpg" class="card-img-top" />
+              <div class="card-body">
+                <h5>Vacuum Cleaner</h5>
+                <p class="fw-bold text-success">Rp1.854.000</p>
+                <button
+                  class="btn btn-primary w-100"
+                  onclick="addToCart('Wajan Anti Lengket',220000)"
+                >
+                  Tambah ke Keranjang
+                </button>
+                <a href="#detail" class="btn btn-outline-secondary w-100 mt-2"
+                  >Detail Produk</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="card product-card">
+              <img src="image/gambar mesin cuci.jpg" class="card-img-top" />
+              <div class="card-body">
+                <h5>Mesin Cuci</h5>
+                <p class="fw-bold text-success">Rp2.305.000</p>
+                <button
+                  class="btn btn-primary w-100"
+                  onclick="addToCart('Wajan Anti Lengket',220000)"
+                >
+                  Tambah ke Keranjang
+                </button>
+                <a href="#detail" class="btn btn-outline-secondary w-100 mt-2"
+                  >Detail Produk</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="card product-card">
+              <img src="image/gambar ember.jpg" class="card-img-top" />
+              <div class="card-body">
+                <h5>Ember Mandi</h5>
+                <p class="fw-bold text-success">Rp278.000</p>
+                <button
+                  class="btn btn-primary w-100"
+                  onclick="addToCart('Wajan Anti Lengket',220000)"
+                >
+                  Tambah ke Keranjang
+                </button>
+                <a href="#detail" class="btn btn-outline-secondary w-100 mt-2"
+                  >Detail Produk</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="card product-card">
+              <img src="image/gambar tempat alat2.jpg" class="card-img-top" />
+              <div class="card-body">
+                <h5>Kotak Peralatan Perbaikan</h5>
+                <p class="fw-bold text-success">Rp247.000</p>
+                <button
+                  class="btn btn-primary w-100"
+                  onclick="addToCart('Wajan Anti Lengket',220000)"
+                >
+                  Tambah ke Keranjang
+                </button>
+                <a href="#detail" class="btn btn-outline-secondary w-100 mt-2"
+                  >Detail Produk</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="card product-card">
+              <img src="image/gambar kulkas.jpg" class="card-img-top" />
+              <div class="card-body">
+                <h5>Kulkas</h5>
+                <p class="fw-bold text-success">Rp2.790.000</p>
+                <button
+                  class="btn btn-primary w-100"
+                  onclick="addToCart('Wajan Anti Lengket',220000)"
+                >
+                  Tambah ke Keranjang
+                </button>
+                <a href="#detail" class="btn btn-outline-secondary w-100 mt-2"
+                  >Detail Produk</a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DETAIL PRODUK -->
+    <section id="detail" class="py-5">
+      <div class="container">
+        <h2 class="fw-bold mb-3">Detail Produk</h2>
+        <p>
+          Produk rumah tangga berkualitas tinggi, tahan lama, dan cocok untuk
+          kebutuhan harian.
+        </p>
+      </div>
+    </section>
+
+    <!-- CART -->
+    <section class="py-5 bg-light">
+      <div class="container">
+        <h2 class="fw-bold">Keranjang Belanja</h2>
+        <ul id="cartList" class="list-group mb-3"></ul>
+        <a id="waBtn" class="btn btn-success">Checkout via WhatsApp</a>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="py-5">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-md-6">
+            <h2 class="fw-bold">Tentang Bariezan HomeMart</h2>
+            <p>
+              Bariezan HomeMart adalah toko kebutuhan rumah tangga yang
+              menyediakan berbagai produk berkualitas untuk menunjang kenyamanan
+              dan kebutuhan sehari-hari. Kami berkomitmen menghadirkan produk
+              yang fungsional, tahan lama, dan bernilai guna, dengan pelayanan
+              yang profesional dan terpercaya. Dengan mengutamakan kualitas,
+              kejujuran, dan kepuasan pelanggan, Ritonga HomeMart terus
+              berinovasi dalam memberikan pengalaman berbelanja yang mudah,
+              aman, dan nyaman. Kepercayaan pelanggan menjadi prioritas utama
+              kami dalam setiap layanan yang kami berikan..
+            </p>
+          </div>
+          <div class="col-md-6">
+            <img
+              src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7"
+              class="img-fluid rounded"
+              alt="About"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="py-5 bg-light">
+      <div class="container">
+        <h2 class="text-center fw-bold mb-4">Hubungi Kami</h2>
+        <div class="row justify-content-center">
+          <div class="col-md-6">
+            <form>
+              <input type="text" class="form-control mb-3" placeholder="Nama" />
+              <input
+                type="email"
+                class="form-control mb-3"
+                placeholder="Email"
+              />
+              <textarea
+                class="form-control mb-3"
+                rows="4"
+                placeholder="Pesan"
+              ></textarea>
+              <button class="btn btn-primary w-100">Kirim</button>
+            </form>
+          </div>
+        </div>
+      </div>
+      <br />
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="contact-section">
+      <div class="container text-center">
+        <h2 class="contact-title">Contact</h2>
+
+        <div class="contact-icons">
+          <a
+            href="https://instagram.com/Bariezan_1609"
+            target="_blank"
+            class="icon-box ig float1"
+          >
+            <i class="bi bi-instagram"></i>
+          </a>
+
+          <a
+            href="https://github.com/muhammadfarishsi16-code"
+            target="_blank"
+            class="icon-box github float2"
+          >
+            <i class="bi bi-github"></i>
+          </a>
+
+          <a
+            href="mailto:muhammadfarishsi16@gmail.com"
+            class="icon-box email float3"
+          >
+            <i class="bi bi-envelope-fill"></i>
+          </a>
+
+          <a
+            href="https://youtube.com/@MuhammadFarshar"
+            target="_blank"
+            class="icon-box yt float4"
+          >
+            <i class="bi bi-youtube"></i>
+          </a>
+        </div>
+
+        <a href="#contact" class="contact-btn">
+          Try Contacting Me With Those Contacts
+        </a>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="py-4 text-center">
+      <p class="mb-0">© 2025 Bariezan HomeMart. All Rights Reserved.</p>
+      <br />
+      <a
+        href="index.html"
+        target="_blank"
+        class="text-center fw-bold mb-4"
+        style="color: antiquewhite; text-align: center"
+      >
+        return to the homepage 👉
+      </a>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+      let cart = [];
+      function addToCart(name, price) {
+        cart.push({ name, price });
+        renderCart();
+      }
+      function renderCart() {
+        const list = document.getElementById("cartList");
+        list.innerHTML = "";
+        let text = "Halo, saya ingin membeli:%0A";
+        cart.forEach((item) => {
+          list.innerHTML += `<li class="list-group-item">${item.name} - Rp${item.price}</li>`;
+          text += `- ${item.name} (Rp${item.price})%0A`;
+        });
+        document.getElementById(
+          "waBtn"
+        ).href = `https://wa.me/628XXXXXXXXXX?text=${text}`;
+      }
+    </script>
+  </body>
+</html>
